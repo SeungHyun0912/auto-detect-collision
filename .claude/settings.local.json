@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tree:*)",
+      "Bash(chmod:*)",
+      "Bash(cmake --version:*)",
+      "Bash(brew install:*)",
+      "Bash(brew list:*)",
+      "Bash(cmake --build:*)"
+    ]
+  }
+}
